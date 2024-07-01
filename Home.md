@@ -7,7 +7,7 @@
 
 ## Índice
 
-* [Fase I - ETL](https://github.com/rafaelpuyau/PUC-Rio/wiki/Documenta%C3%A7%C3%A3o)
+* [Fase I - ETL](https://github.com/rafaelpuyau/PUC-Rio/wiki/Documenta%C3%A7%C3%A3o-%E2%80%90-Fase-I)
 * Fase II 
 * Fase III
 
