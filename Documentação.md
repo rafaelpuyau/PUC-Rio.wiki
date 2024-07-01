@@ -22,4 +22,13 @@ Abaixo estão os passos comentados para o processo de **ETL**:
 3. Carregamento do dataset para um dataframe _pandas_ com `pd.read_csv` e em seguida a conversão para um dataframe _pyspark_ com `spark.createDataFrame`
 ![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/8a3e8976-73da-43cc-8b5b-deb263e3bc65)
 
+4. Salvando o conjunto de dados no _databricks file system_ e convertendo-o para o formato `parquet`
+![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/fff1d874-045c-45cd-bfd1-ab02da634939)
+
+5. Criação de uma tabela temporária para o uso de comandos SQL
+![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/18985457-e182-4529-a98f-2bd158e78cc6)
+
+6. Mensagem que informa o encerrmento desta etapa
+![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/40313cfb-9070-427e-ad59-96ca2feaefe8)
+
 
