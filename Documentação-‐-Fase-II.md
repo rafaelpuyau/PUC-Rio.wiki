@@ -54,3 +54,17 @@ Q2. Qual a quantidade entre pessoas do sexo masculino e feminino de apresentarem
 ![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/ada69d8b-8c73-4e24-9608-ee5de16b4a54)
 ![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/f390377b-3229-45b4-b856-5312e2056bd1)
 
+Q3. Qual a quantidade da tendência de ataque do coração por tipo de dor no peito?
+![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/fa0953d4-0ba4-4e43-a1ab-43caf55357f3)
+![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/92f50c7b-279a-4f87-aceb-b1953902b7fd)
+
+Q4. Qual a quantidade de pessoas do sexo masculino e feminino por nível de talassemia?
+![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/3e7b2615-b3dd-4881-8fab-1cf9194d92c3)
+![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/83eb2bee-25d6-43d6-a093-073390eb8648)
+![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/71e8b1d9-c1c1-4e04-8825-693958cbbc15)
+
+Q5. Qual a quantidade da tendência de ataque do coração por slope?
+![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/03b8b926-de06-4a63-92db-01757f6de5f7)
+![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/abeb7146-4857-4dca-9eda-1d9531575637)
+
+
