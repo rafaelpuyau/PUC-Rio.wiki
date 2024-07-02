@@ -68,24 +68,25 @@ Q2. Qual a quantidade entre pessoas do sexo masculino e feminino de apresentarem
 ![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/f390377b-3229-45b4-b856-5312e2056bd1)
 
 Q3. Qual a quantidade da tendência de ataque do coração por tipo de dor no peito?
+
 Existem quatro tipos de dor no peito:
 
-    * angina assintomática (valor 0 no dataset)
-    * atípica (valor 1 no dataset)
-    * dor não anginosa (valor 2 no dataset)
-    * angina típica (valor 3 no dataset)
+* angina assintomática (valor 0 no dataset)
+* atípica (valor 1 no dataset)
+* dor não anginosa (valor 2 no dataset)
+* angina típica (valor 3 no dataset)
 
 A maioria dos pacientes com doenças cardíacas apresenta dor no peito assintomática. Esse grupo de pessoas pode apresentar sintomas atípicos, como indigestão, gripe ou distensão muscular no peito. Um ataque assintomático, como qualquer ataque cardíaco, envolve bloqueio do fluxo sanguíneo para o coração e possíveis danos ao músculo cardíaco. Os fatores de risco para ataques cardíacos assintomáticos são os mesmos daqueles com sintomas cardíacos. Esses fatores incluem:
 
-    * Idade
-    * Diabetes
-    * Excesso de peso
-    * História familiar de doença cardíaca
-    * Pressão alta
-    * Colesterol alto
-    * Falta de exercício
-    * Ataque cardíaco prévio
-    * Uso do tabaco
+* Idade
+* Diabetes
+* Excesso de peso
+* História familiar de doença cardíaca
+* Pressão alta
+* Colesterol alto
+* Falta de exercício
+* Ataque cardíaco prévio
+* Uso do tabaco
 
 ![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/fa0953d4-0ba4-4e43-a1ab-43caf55357f3)
 ![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/92f50c7b-279a-4f87-aceb-b1953902b7fd)
