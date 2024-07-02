@@ -37,6 +37,7 @@ A diferença entre os métodos `describe`e `summary` é que neste segundo, são 
 
 5. Eliminando valores duplicados no conjunto de dados
 ![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/75250a6b-625b-4cde-9b8b-9be44597baf1)
+Neste conjunto de dados havia 723 observações duplicadas. Para que não tenha um problema no algoritmo de machine learning, gerando um vício no mesmo, essas observações duplicadas foram removidas.
 
 6. Transformação de valores numéricos em categóricos e criando uma nova coluna `descritive_sex`
 ![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/0180b11c-6096-4c7c-8f1e-1db45ef9193e)
