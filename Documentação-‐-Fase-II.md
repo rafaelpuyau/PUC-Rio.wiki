@@ -30,10 +30,27 @@ A diferença entre os métodos `describe`e `summary` é que neste segundo, são 
 4. Verificação de valores nulos 
 ![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/ffbea951-f15b-4905-926b-08fac4d013d2)
 
-5. Eliminando valores dupliados no conjunto de dados
+5. Eliminando valores duplicados no conjunto de dados
 ![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/75250a6b-625b-4cde-9b8b-9be44597baf1)
 
+6. Transformação de valores numéricos em categóricos e criando uma nova coluna `descritive_sex`
+![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/0180b11c-6096-4c7c-8f1e-1db45ef9193e)
+
+7. Transformação de valores numéricos em categóricos na coluna `target`
+![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/cf6949e8-fdc9-4fd0-b331-592bd3086ced)
+
+8. Atualização da tabela temporária após o pré-processamento para a execução dos comandos em `SQL`
+![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/30d98807-e802-4227-bb93-59defb66dbe0)
 
 ##### Queries
 
-Optei por responder as 10 questões, tanto em `SQL` quanto em `PySpark` usando, neste caso, os _dataframes_.
+Elaborei 10 perguntas para serem respondidas com `SQL` e em `PySpark` usando, neste caso, os _dataframes_, conforme a seguir:
+
+Q1. Qual a distribuição entre pessoas do sexo masculino e feminino?
+![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/cf60c662-b510-4609-9773-305452689c30)
+![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/495a74b3-9f1f-4156-b591-edef0a95ae8d)
+
+Q2. Qual a quantidade entre pessoas do sexo masculino e feminino de apresentarem tendência de ataque do coração?
+![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/ada69d8b-8c73-4e24-9608-ee5de16b4a54)
+![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/f390377b-3229-45b4-b856-5312e2056bd1)
+
