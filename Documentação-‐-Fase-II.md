@@ -40,8 +40,6 @@ VALE LEMBRAR
 
     "Entra lixo, sai lixo"
 
-
-
 5. Eliminando valores duplicados no conjunto de dados
 ![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/75250a6b-625b-4cde-9b8b-9be44597baf1)
 Neste conjunto de dados havia 723 observações duplicadas. Para que não tenha um problema no algoritmo de machine learning, gerando um vício no mesmo, essas observações duplicadas foram removidas.
@@ -56,6 +54,10 @@ Neste conjunto de dados havia 723 observações duplicadas. Para que não tenha 
 ![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/30d98807-e802-4227-bb93-59defb66dbe0)
 
 ##### Queries
+
+A doença cardíaca é muito comum em idosos, composta pela faixa etária de 60 anos ou mais, porém, pode ser fatal para pessoas mais jovens. O conjunto de dados estudado mostra que pessoas na faixa etária entre 38 e 43 anos, 47 à 57 anos e 62 à 71 anos tem maior probabilidade de ter um ataque do coração. Vale ressaltar que possoas com idade inferior à 33 anos e superior à 71 anos tem baixa propensão de sofrer desse mal.
+
+![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/22fd34cb-650f-43e8-aa56-b0c19bea5d1c)
 
 Elaborei 10 perguntas para serem respondidas com `SQL` e em `PySpark` usando, neste caso, os _dataframes_, conforme a seguir:
 
