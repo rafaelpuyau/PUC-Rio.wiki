@@ -34,6 +34,13 @@ A diferença entre os métodos `describe`e `summary` é que neste segundo, são 
 
 4. Verificação de valores nulos 
 ![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/ffbea951-f15b-4905-926b-08fac4d013d2)
+O conjunto de dados não apresenta nenhum valor nulo, o que é muito bom! A qualidade de dados, para os modelos de **Machine Learning** é muito importante! Outro ponto a salientar é a redução do conjunto de dados (70,53%). O pouco número de observações poderá impactar o treinamento do modelo não deixando uma acurácia muito alta. No dia-a-dia, seria necessário buscar mais dados para melhorar a performance do modelo bem como sua acurácia. A engenharia de dados poderá coletar mais dados de outras fontes e juntas essas bases no pipeline de dados.
+
+VALE LEMBRAR
+
+    "Entra lixo, sai lixo"
+
+
 
 5. Eliminando valores duplicados no conjunto de dados
 ![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/75250a6b-625b-4cde-9b8b-9be44597baf1)
