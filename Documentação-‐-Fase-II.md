@@ -9,7 +9,21 @@
 
 Após o processo de ETL, o conjunto de dados se encontra no ambiente de _cloud_ do *Databricks*. Antes de responder as perguntas, explorei e analisei o dataset para conhecer um pouco mais sobre os dados. 
 
+Esta fase ocorreu na camada `silver` do meu `pipeline de dados`. 
+![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/6717b7a4-59b6-4d15-896a-24bf568a0ad3)
+
 ##### Pré-processamento
+
+A análise e o pré-processamento foram realizados em `PySpark`.
+
+1. Importação das funções do `PySpark`
+![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/e4091f45-709a-428f-b83e-3f839f682465)
+
+2. Verificando o shape do conjunto de dados
+![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/62367a01-1e01-4675-ba19-cc621d4f2f34)
+
+3. Coletando informações
+![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/9b8d21e5-e5e2-4799-a9d0-9dc798953e99)
 
 
 ##### Queries
