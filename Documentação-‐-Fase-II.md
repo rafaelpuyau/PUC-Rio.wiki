@@ -92,6 +92,9 @@ A maioria dos pacientes com doenças cardíacas apresenta dor no peito assintom�
 ![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/92f50c7b-279a-4f87-aceb-b1953902b7fd)
 
 Q4. Qual a quantidade de pessoas do sexo masculino e feminino por nível de talassemia?
+
+A cardiomiopatia beta talassemia é caracterizada principalmente por dois fenótipos distintos, tipo dilatado, com dilatação ventricular esquerda e contratilidade prejudicada e um fenótipo restritivo, com sensação ventricular esquerda restritiva, hipertensão pulmonar e insuficiência cardíaca direita. Problemas cardíacos, insuficiência cardíaca congestiva e ritmos cardíacos anormais podem estar associados à talassemia grave.
+
 ![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/3e7b2615-b3dd-4881-8fab-1cf9194d92c3)
 ![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/83eb2bee-25d6-43d6-a093-073390eb8648)
 ![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/71e8b1d9-c1c1-4e04-8825-693958cbbc15)
