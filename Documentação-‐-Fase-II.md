@@ -5,7 +5,7 @@
 ### Author: Rafael Puyau
 ### Data: 12/07/2024
 
-#### Fase I - Pré-processamento e Queries
+#### Fase II - Pré-processamento e Queries
 
 Após o processo de ETL, o conjunto de dados se encontra no ambiente de _cloud_ do *Databricks*. Antes de responder as perguntas, explorei e analisei o dataset para conhecer um pouco mais sobre os dados. 
 
