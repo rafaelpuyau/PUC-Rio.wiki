@@ -22,3 +22,7 @@ No desenvolvimento do código (realizdo na Sprint anterior), técnicas como feat
 Por fim, gostaria de expressar minha gratidão à PUC-Rio pelo compartilhamento do conhecimento e pela oportunidade de realizar este trabalho.
 
 Esta colaboração serve como motivação para aprimorar o modelo e o pipeline apresentados e continuar explorando novas soluções para resolver uma variedade de problemas em diferentes setores da economia e da vida.
+
+#### Autoavaliação
+
+
