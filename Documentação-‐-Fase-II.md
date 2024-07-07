@@ -34,7 +34,7 @@ A diferença entre os métodos `describe`e `summary` é que neste segundo, são 
 
 4. Verificação de valores nulos 
 ![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/ffbea951-f15b-4905-926b-08fac4d013d2)
-O conjunto de dados não apresenta nenhum valor nulo, o que é muito bom! A qualidade de dados, para os modelos de **Machine Learning** é muito importante! Outro ponto a salientar é a redução do conjunto de dados (70,53%). O pouco número de observações poderá impactar o treinamento do modelo não deixando uma acurácia muito alta. No dia-a-dia, seria necessário buscar mais dados para melhorar a performance do modelo bem como sua acurácia. A engenharia de dados poderá coletar mais dados de outras fontes e juntas essas bases no pipeline de dados.
+O conjunto de dados não apresenta nenhum valor nulo, o que é muito bom! A qualidade de dados, para os modelos de **Machine Learning** é muito importante!
 
 VALE LEMBRAR
 
@@ -42,7 +42,8 @@ VALE LEMBRAR
 
 5. Eliminando valores duplicados no conjunto de dados
 ![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/75250a6b-625b-4cde-9b8b-9be44597baf1)
-Neste conjunto de dados havia 723 observações duplicadas. Para que não tenha um problema no algoritmo de machine learning, gerando um vício no mesmo, essas observações duplicadas foram removidas.
+Neste conjunto de dados havia 723 observações duplicadas. Para que não tenha um problema no algoritmo de machine learning, gerando um vício no mesmo, essas observações duplicadas foram removidas. Esta a redução do conjunto de dados em  70,53% poderá impactar o treinamento do modelo não deixando uma acurácia muito alta. 
+No dia-a-dia, seria necessário buscar mais dados para melhorar a performance do modelo bem como sua acurácia. A engenharia de dados poderá coletar mais dados de outras fontes e juntar essas bases ao longo do pipeline de dados.
 
 6. Transformação de valores numéricos em categóricos e criando uma nova coluna `descritive_sex`
 ![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/0180b11c-6096-4c7c-8f1e-1db45ef9193e)
