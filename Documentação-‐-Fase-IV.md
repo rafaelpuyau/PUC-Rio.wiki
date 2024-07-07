@@ -9,7 +9,7 @@
 
 Em conclusão, este trabalho de análise de um conjunto de dados sobre ataques cardíacos revelou insights valiosos e desafios interessantes para abordagens futuras utilizando modelos de machine learning.
 
-Apesar do conjunto de dados limitado, o modelo desenvolvido demonstrou uma acurácia regular. No entanto, para uma avaliação mais abrangente, futuras iterações devem incluir métricas como Precisão e Recall, oferecendo uma visão mais completa do desempenho do modelo.
+Apesar do conjunto de dados limitado, o modelo desenvolvido, na Sprint II,  demonstrou uma acurácia regular. No entanto, para uma avaliação mais abrangente, futuras iterações devem incluir métricas como Precisão e Recall, oferecendo uma visão mais completa do desempenho do modelo.
 
 Durante a análise exploratória, ficou evidente que os homens têm uma tendência maior a sofrerem riscos de infarto em comparação com as mulheres. Explorar mais essa disparidade de gênero pode oferecer insights valiosos para estratégias de prevenção e tratamento.
 
