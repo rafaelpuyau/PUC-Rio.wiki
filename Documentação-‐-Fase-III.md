@@ -7,7 +7,7 @@
 
 #### Fase III - Apresentação dos Dados
 
-Para a camada _gold_, gerei alguns gráficos para melhor visualização dos usuários que potencialmente irão consumir esse conteúdo. É a camada de apresentação.
+Para a camada `gold`, gerei alguns gráficos para melhor visualização dos usuários que potencialmente irão consumir esse conteúdo. É a camada de apresentação.
 
 Q1. Qual a distribuição entre pessoas do sexo masculino e feminino?
 ![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/63babfe1-04d5-4d0a-a8f5-d4e6862b7afa)
