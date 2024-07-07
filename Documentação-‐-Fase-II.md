@@ -42,7 +42,7 @@ VALE LEMBRAR
 
 5. Eliminando valores duplicados no conjunto de dados
 ![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/75250a6b-625b-4cde-9b8b-9be44597baf1)
-Neste conjunto de dados havia 723 observações duplicadas. Para que não tenha um problema no algoritmo de machine learning, gerando um vício no mesmo, essas observações duplicadas foram removidas. Esta a redução do conjunto de dados em  70,53% poderá impactar o treinamento do modelo não deixando uma acurácia muito alta. 
+Neste conjunto de dados havia 723 observações duplicadas. Para que não tenha um problema no algoritmo de machine learning, gerando um vício no mesmo, essas observações duplicadas foram removidas. Esta redução do conjunto de dados em  70,53% poderá impactar o treinamento do modelo não deixando uma acurácia muito alta. 
 No dia-a-dia, seria necessário buscar mais dados para melhorar a performance do modelo bem como sua acurácia. A engenharia de dados poderá coletar mais dados de outras fontes e juntar essas bases ao longo do pipeline de dados.
 
 6. Transformação de valores numéricos em categóricos e criando uma nova coluna `descritive_sex`
