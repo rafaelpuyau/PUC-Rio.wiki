@@ -9,7 +9,7 @@
 
 O conjunto de dados foi, inicialmente, obtido no [kaggle](https://www.kaggle.com/datasets/johnsmith88/heart-disease-dataset), uma fonte reconhecida por disponibilizar conjuntos de dados de alta qualidade para projetos de machine learning, data science e data engineering. Isso garante a confiabilidade e a integridade dos dados utilizados nesta sprint. 
 
-Para este trabalho, em específico, e para demonstrar um processo, mínimo de ETL, optei por usar o dataset que já se encontra nesse repositório, fazendo a carga do mesmo através da _raw url_ que o Github disponibiliza. 
+Para este trabalho, em específico, e para demonstrar um processo, mínimo de ETL, optei por usar o dataset que já se encontra nesse repositório, fazendo a carga do mesmo através da `raw url` que o Github disponibiliza. 
 
 Abaixo estão os passos comentados para o processo de **ETL**:
 
@@ -30,5 +30,3 @@ Abaixo estão os passos comentados para o processo de **ETL**:
 
 6. Mensagem que informa o encerrmento desta etapa
 ![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/40313cfb-9070-427e-ad59-96ca2feaefe8)
-
-
