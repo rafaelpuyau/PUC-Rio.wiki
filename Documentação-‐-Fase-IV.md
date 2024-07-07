@@ -29,12 +29,12 @@ Esta colaboração serve como motivação para aprimorar o modelo e o pipeline a
 Com grande satisfação, registro a finalização do meu trabalho, que compreende um pipeline de dados completo, desde a camada `bronze`(ETL) até a camada `gold`(Visualização). Na camada `silver`, realizei as transformações necessárias para o pré-processamento dos dados e respondi às 10 perguntas elaboradas para este MVP. 
 
 ##### Superando Desafios com Soluções Criativas
-Apesar de utilizar o **Databricks Community Edition**, que limita o uso do Unity Catalog e Workflows, consegui alcançar meus objetivos de forma criativa. Criei um catálogo de dados através de uma tabela em markdown no GitHub e simulei um pipeline de dados com a criação de 3 notebooks (cada um representando uma camada) e um quarto notebook responsável por realizar a integração entre eles. Essa solução me permiiu automatizar o pipeline com sucesso. 
+Apesar de utilizar o **Databricks Community Edition**, que limita o uso do Unity Catalog e Workflows, consegui alcançar meus objetivos de forma criativa. Criei um catálogo de dados através de uma tabela em markdown no GitHub e simulei um pipeline de dados com a criação de 3 notebooks (cada um representando uma camada) e um quarto notebook responsável por realizar a integração entre eles. Essa solução me permitiu automatizar o pipeline com sucesso. 
 
 ##### Visão para o Futuro : Aprimoramentos e Enriquecimento
 Reconheço que a solução apresentada neste MVP possui potencial para aprimoramento e enriquecimentos significativos. Acredito que a utilização da versão paga da plataforma Databricks, aliada à integração com a **AWS** (Amazon Web Services), traria diversos benefícios: 
 
-* **Recursos Avançados**: acesso a recursos como delta tables, arquivos delta, unity catalog e workflos, impulsionando a eficiência e escalabilidade do pipeline
+* **Recursos Avançados**: acesso a recursos como delta tables, arquivos delta, unity catalog e workflows, impulsionando a eficiência e escalabilidade do pipeline
 * **Machine Learning Integrado**: integração da plataforma Machine Learning do Databricks, permitindo análises preditivas e insights valiosos a partir dos dados
 * **Otimização de Desempenho**: exploração de recursos avançados da versão paga para otimizar o desempenho do pipeline e reduzir custos computacionais
 
