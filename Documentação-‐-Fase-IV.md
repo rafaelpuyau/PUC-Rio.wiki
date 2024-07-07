@@ -23,6 +23,31 @@ Por fim, gostaria de expressar minha gratidão à PUC-Rio pelo compartilhamento 
 
 Esta colaboração serve como motivação para aprimorar o modelo e o pipeline apresentados e continuar explorando novas soluções para resolver uma variedade de problemas em diferentes setores da economia e da vida.
 
-#### Autoavaliação
+#### Autoavaliação - Enfatizando conquistas e oportunidades
 
+##### Trabalho finalizado : Pipeline de Dados Completo
+Com grande satisfação, registro a finalização do meu trabalho, que compreende um pipeline de dados completo, desde a camada `bronze`(ETL) até a camada `gold`(Visualização). Na camada `silver`, realizei as transformações necessárias para o pré-processamento dos dados e respondi às 10 perguntas elaboradas para este MVP. 
+
+##### Superando Desafios com Soluções Criativas
+Apesar de utilizar o **Databricks Community Edition**, que limita o uso do Unity Catalog e Workflows, consegui alcançar meus objetivos de forma criativa. Criei um catálogo de dados através de uma tabela em markdown no GitHub e simulei um pipeline de dados com a criação de 3 notebooks (cada um representando uma camada) e um quarto notebook responsável por realizar a integração entre eles. Essa solução me permiiu automatizar o pipeline com sucesso. 
+
+##### Visão para o Futuro: Aprimoramentos e Enriquecimento
+Reconheço que a solução apresentada neste MVP possui potencial para aprimoramento e enriquecimentos significativos. Acredito que a utilização da versão paga da plataforma Databricks, aliada à integração com a **AWS** (Amazon Web Services), traria diversos benefícios: 
+
+* **Recursos Avançados**: acesso a recursos como delta tables, arquivos delta, unity catalog e workflos, impulsionando a eficiência e escalabilidade do pipeline
+* **Machine Learning Integrado**: integração da plataforma Machine Learning do Databricks, permitindo análises preditivas e insights valiosos a partir dos dados
+* **Otimização de Desempenho**: exploração de recursos avançados da versão paga para otimizar o desempenho do pipeline e reduzir custos computacionais
+
+##### Conclusão - Avançando com Ambição
+Estou confiante de que, com a implementação das melhorias propostas, o pipeline de dados se tornará ainda mais robusto, eficiente e capaz de gerar insights valiosos para o negócio. 
+
+Agradeço a oportunidade de ter realizado este trabalho e me coloco à disposição para futuras contribuições. 
+
+###### Melhorias adicionais: 
+
+* **Quantificação de resultados**: incluir dados concretos que demonstrem o impacto do pipeline, como tempo de processamento reduzido, custos otimizados ou insights gerados
+
+* **Detalhes técnicos**: apresentar detalhes técnicos relevantes sobre as soluções implementadas, como ferramentas utilizadas, desafios enfrentados e soluções inovadoras
+
+* **Clareza e concisão**: revisar o texto para garantir clareza, concisão e linguagem adequada ao público-alvo
 
