@@ -34,7 +34,7 @@ Apesar de utilizar o **Databricks Community Edition**, que limita o uso do Unity
 ##### Visão para o Futuro : Aprimoramentos e Enriquecimento
 Reconheço que a solução apresentada neste MVP possui potencial para aprimoramento e enriquecimentos significativos. Acredito que a utilização da versão paga da plataforma **Databricks**, aliada à integração com a **AWS** (Amazon Web Services), trará diversos benefícios: 
 
-* **Recursos Avançados**: acesso a recursos como delta tables, arquivos delta, unity catalog e workflows, impulsionando a eficiência e escalabilidade do pipeline
+* **Recursos Avançados**: acesso a recursos como delta live tables, arquivos delta, unity catalog e workflows, impulsionando a eficiência e escalabilidade do pipeline
 * **Machine Learning Integrado**: integração da plataforma Machine Learning do Databricks, permitindo análises preditivas e insights valiosos a partir dos dados
 * **Otimização de Desempenho**: exploração de recursos avançados da versão paga para otimizar o desempenho do pipeline e reduzir custos computacionais
 
