@@ -67,11 +67,11 @@ A doença cardíaca é muito comum em idosos, composta pela faixa etária de 60 
 Elaborei 10 perguntas para serem respondidas com `SQL` e em `PySpark` usando, neste caso, os _dataframes_, conforme a seguir:
 
 Q1. Qual a distribuição entre pessoas do sexo masculino e feminino?
-![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/cf60c662-b510-4609-9773-305452689c30)
+![image](https://github.com/user-attachments/assets/73cedde7-bad7-4805-b3f9-6b5423ef1e55)
 ![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/495a74b3-9f1f-4156-b591-edef0a95ae8d)
 
 Q2. Qual a quantidade entre pessoas do sexo masculino e feminino de apresentarem tendência de ataque do coração?
-![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/ada69d8b-8c73-4e24-9608-ee5de16b4a54)
+![image](https://github.com/user-attachments/assets/eb5c269b-3a2f-4755-8fcf-6ae16c7eebc9)
 ![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/f390377b-3229-45b4-b856-5312e2056bd1)
 
 Q3. Qual a quantidade da tendência de ataque do coração por tipo de dor no peito?
@@ -95,7 +95,7 @@ A maioria dos pacientes com doenças cardíacas apresenta dor no peito assintom�
 * Ataque cardíaco prévio
 * Uso do tabaco
 
-![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/fa0953d4-0ba4-4e43-a1ab-43caf55357f3)
+![image](https://github.com/user-attachments/assets/ac0b9291-20bf-4bb4-91b8-feb8c942ca12)
 ![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/92f50c7b-279a-4f87-aceb-b1953902b7fd)
 
 Q4. Qual a quantidade de pessoas do sexo masculino e feminino por nível de talassemia?
