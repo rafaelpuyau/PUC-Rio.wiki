@@ -39,3 +39,5 @@ Q9. Qual a idade da pessoa mais nova e mais velha do conjunto de dados, por sexo
 
 Q10. Quantas pessoas, por faixa etária, com colesterol acima de 300 apresentam tendência de um ataque do coração?
 ![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/2933ab45-989d-45cf-9bba-5c3c1d4bc5ee)
+
+[Clique aqui](https://github.com/rafaelpuyau/PUC-Rio/blob/main/Sprint_III/gold.ipynb) para visualizar o notebook da camada **gold**
