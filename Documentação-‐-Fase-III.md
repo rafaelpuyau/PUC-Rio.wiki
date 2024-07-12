@@ -9,6 +9,8 @@
 
 Para a camada `gold`, gerei alguns gráficos para melhor visualização dos usuários que potencialmente irão consumir esse conteúdo. É a camada de apresentação.
 
+**OBS** : Apresento, a seguir, os gráficos gerados pelas consultas `SQL` da camada `silver`. Na conclusão, compilei as análises das questões abordadas, tecendo um panorama coeso e direcionando o olhar para o futuro desta solução. 
+
 Q1. Qual a distribuição entre pessoas do sexo masculino e feminino?
 ![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/63babfe1-04d5-4d0a-a8f5-d4e6862b7afa)
 
