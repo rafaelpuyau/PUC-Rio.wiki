@@ -25,6 +25,18 @@ Abaixo estão os passos comentados para o processo de **ETL**:
 4. Salvando o conjunto de dados no _databricks file system_ e convertendo-o para o formato `parquet`
 ![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/fff1d874-045c-45cd-bfd1-ab02da634939)
 
+__VALE LEMBRAR__ : CSV e Parquet são dois formatos de arquivo populares para armazenar dados tabulares, mas cada um possui características e vantagens distintas que os tornam adequados para diferentes cenários. Neste momento, optei por converter minha fonte de dados para o formato Parquet devido as suas características como: 
+
+* Armazenamento em coluna : armazena dados em colunas em vez de linhas, o que otimiza o acesso a colunas específicas e acelara consultas complexas. Além de facilitar a compactação eficiente dos dados
+
+* Compressão embutida : reduz significativamente o tamanho do arquivo com economia de espaço de armazenamento
+
+* Metadados ricos : este formato inclui metadados que descrevem a estrutura e os tipos de dados de cada coluna, aprimorando a confiabilidade e a legibilidade dos dados
+
+* Suporte a particionamento : permite particionar dados em arquivos menores com base em colunas específicas, otimizando consultas em grandes conjuntos de dados. Ideal para se trabalhar na plataforma Databricks
+
+* Melhor desempenho para análise de big data : este formato é projetado para análise de big data, oferecendo desempenho superior em consultas complexas e processamento de dados em larga escala, especialmente quando utilizado com frameworks como Apache Spark e Hadoop. Logo, como trabalhei no **Databricks**, este formato foi a escolha mais acertada
+
 5. Criação de uma tabela temporária para o uso de comandos SQL
 ![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/18985457-e182-4529-a98f-2bd158e78cc6)
 
