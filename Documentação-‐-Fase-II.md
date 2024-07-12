@@ -30,7 +30,7 @@ A análise e o pré-processamento foram realizados em `PySpark`.
 3. Coletando informações
 ![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/9b8d21e5-e5e2-4799-a9d0-9dc798953e99)
 ![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/63945728-7ac8-4a55-b868-d9203ec1420e)
-A diferença entre os métodos `describe`e `summary` é que neste segundo, são apresentados os _quartis_.
+A diferença entre os métodos `describe`e `summary` é que neste segundo, são apresentados os _quartis_ e assim conseguimos visualizar e entender a distribuição dos dados.
 
 4. Verificação de valores nulos 
 ![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/ffbea951-f15b-4905-926b-08fac4d013d2)
