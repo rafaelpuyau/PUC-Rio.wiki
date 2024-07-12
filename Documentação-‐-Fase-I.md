@@ -33,7 +33,7 @@ __VALE LEMBRAR__ : CSV e Parquet são dois formatos de arquivo populares para ar
 
 * Metadados ricos : este formato inclui metadados que descrevem a estrutura e os tipos de dados de cada coluna, aprimorando a confiabilidade e a legibilidade dos dados
 
-* Suporte a particionamento : permite particionar dados em arquivos menores com base em colunas específicas, otimizando consultas em grandes conjuntos de dados. Ideal para se trabalhar na plataforma Databricks
+* Suporte a particionamento : permite particionar dados em arquivos menores com base em colunas específicas, otimizando consultas em grandes conjuntos de dados. Ideal para se trabalhar na plataforma **Databricks**
 
 * Melhor desempenho para análise de big data : este formato é projetado para análise de big data, oferecendo desempenho superior em consultas complexas e processamento de dados em larga escala, especialmente quando utilizado com frameworks como Apache Spark e Hadoop. Logo, como trabalhei no **Databricks**, este formato foi a escolha mais acertada
 
