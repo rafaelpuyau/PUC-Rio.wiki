@@ -131,4 +131,7 @@ Q10. Quantas pessoas, por faixa etária, com colesterol acima de 300 apresentam 
 ![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/76f7e4d0-4672-4d63-a87e-f505b529db5d)
 ![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/521eefa5-ff4c-416b-96b4-f3b12d054c0b)
 
+![image](https://github.com/user-attachments/assets/174c05bf-2b30-42bb-aa07-ca27e8b1035c)
+
+
 [Clique aqui](https://github.com/rafaelpuyau/PUC-Rio/blob/main/Sprint_III/silver.ipynb) para visualizar o notebook da camada **silver**
