@@ -32,7 +32,7 @@ Com grande satisfação, registro a finalização do meu trabalho, que compreend
 Apesar de utilizar o **Databricks Community Edition**, que limita o uso do Unity Catalog e Workflows, consegui alcançar meus objetivos de forma criativa. Criei um catálogo de dados através de uma tabela em markdown no GitHub e simulei um pipeline de dados com a criação de 3 notebooks (cada um representando uma camada) e um quarto notebook responsável por realizar a integração entre eles. Essa solução me permitiu automatizar o pipeline com sucesso. 
 
 ##### Visão para o Futuro : Aprimoramentos e Enriquecimento
-Reconheço que a solução apresentada neste MVP possui potencial para aprimoramento e enriquecimentos significativos. Acredito que a utilização da versão paga da plataforma **Databricks**, aliada à integração com a **AWS** (Amazon Web Services), traria diversos benefícios: 
+Reconheço que a solução apresentada neste MVP possui potencial para aprimoramento e enriquecimentos significativos. Acredito que a utilização da versão paga da plataforma **Databricks**, aliada à integração com a **AWS** (Amazon Web Services), trará diversos benefícios: 
 
 * **Recursos Avançados**: acesso a recursos como delta tables, arquivos delta, unity catalog e workflows, impulsionando a eficiência e escalabilidade do pipeline
 * **Machine Learning Integrado**: integração da plataforma Machine Learning do Databricks, permitindo análises preditivas e insights valiosos a partir dos dados
