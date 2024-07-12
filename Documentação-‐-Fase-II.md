@@ -102,32 +102,32 @@ Q4. Qual a quantidade de pessoas do sexo masculino e feminino por nível de tala
 
 A cardiomiopatia beta talassemia é caracterizada principalmente por dois fenótipos distintos, tipo dilatado, com dilatação ventricular esquerda e contratilidade prejudicada e um fenótipo restritivo, com sensação ventricular esquerda restritiva, hipertensão pulmonar e insuficiência cardíaca direita. Problemas cardíacos, insuficiência cardíaca congestiva e ritmos cardíacos anormais podem estar associados à talassemia grave.
 
-![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/3e7b2615-b3dd-4881-8fab-1cf9194d92c3)
+![image](https://github.com/user-attachments/assets/22f08f40-9121-496f-957f-f7bf37ff6bcb)
 ![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/83eb2bee-25d6-43d6-a093-073390eb8648)
 ![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/71e8b1d9-c1c1-4e04-8825-693958cbbc15)
 
 Q5. Qual a quantidade da tendência de ataque do coração por slope?
-![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/03b8b926-de06-4a63-92db-01757f6de5f7)
+![image](https://github.com/user-attachments/assets/f6281d11-9a23-482b-afd7-f766646a16eb)
 ![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/abeb7146-4857-4dca-9eda-1d9531575637)
 
 Q6. Quantas pessoas do sexo masculino e do sexo feminino tem entre 30 e 50 anos?
-![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/e2ffe630-916b-484f-b84a-80b934d5a4fc)
+![image](https://github.com/user-attachments/assets/cc5b1e11-094e-487f-8028-632e8a95aed6)
 ![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/e073492e-5401-47a6-9748-09b1dbc57cbb)
 
 Q7. Quantas pessoas, por sexo, abaixo dos 50 anos possem tendência de um ataque do coração?
-![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/5ea3cbac-7b35-4aa0-a2d6-ef9e7f1cd974)
+![image](https://github.com/user-attachments/assets/9a214445-f8b7-44bf-adfc-e54834732693)
 ![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/299322d1-7de7-4ae0-95ee-830fa1c583c6)
 
 Q8. Qual a média de idade das mulheres entrevistadas que não possuem tendência de sofrer de um ataque do coração?
-![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/55fb584c-b3d3-40e0-bd7f-fa34d30b72d4)
+![image](https://github.com/user-attachments/assets/5716c446-d5fc-4186-929e-7655cd04219a)
 ![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/92c152a5-45c4-4036-9320-4836d9330799)
 
 Q9. Qual a idade da pessoa mais nova e mais velha do conjunto de dados, por sexo?
-![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/a63e1a8c-46aa-422f-9c74-ada4c759dd5c)
+![image](https://github.com/user-attachments/assets/02addcb5-b4ed-4242-b811-6f5515ea593f)
 ![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/96dfc19f-c601-4d33-ab52-3e529d8957c5)
 
 Q10. Quantas pessoas, por faixa etária, com colesterol acima de 300 apresentam tendência de um ataque do coração?
-![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/3d01978b-f09b-4b0b-b5c7-46677849bbd7)
+![image](https://github.com/user-attachments/assets/221d98b2-b6f0-4754-9d16-bbebdea04dce)
 ![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/76f7e4d0-4672-4d63-a87e-f505b529db5d)
 ![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/521eefa5-ff4c-416b-96b4-f3b12d054c0b)
 
