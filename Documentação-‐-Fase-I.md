@@ -39,7 +39,7 @@ __VALE LEMBRAR__ : CSV e Parquet são dois formatos de arquivo populares para ar
 
 5. Criação das tabelas temporária (`heart`) e permanente (`tbl_heart`) para o uso de comandos SQL
 ![image](https://github.com/user-attachments/assets/a913f75c-9376-4eaf-a7ea-bc738a4d3993)
-
+![image](https://github.com/user-attachments/assets/92386105-2efd-4d0e-ab96-049ffede7645)
 ![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/18985457-e182-4529-a98f-2bd158e78cc6)
 
 6. Mensagem que informa o encerrmento desta etapa
