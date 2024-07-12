@@ -7,14 +7,14 @@
 
 #### Fase II - Pré-processamento e Queries
 
-Após o processo de ETL, o conjunto de dados se encontra no ambiente de _cloud_ do *Databricks*. Antes de responder as perguntas, explorei e analisei o dataset para conhecer um pouco mais sobre os dados. 
+Após o processo de ETL, o conjunto de dados se encontra no ambiente de _cloud_ do **Databricks**. Antes de responder as perguntas, explorei e analisei o dataset para conhecer um pouco mais sobre os dados. 
 
 Esta fase ocorreu na camada `silver` do meu `pipeline de dados`. 
 ![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/6717b7a4-59b6-4d15-896a-24bf568a0ad3)
 
 ##### Pré-processamento
 
-A primeira etapa foi realizar o profiling do conjunto de dados, usando os recursos do próprio *Databricks*. 
+A primeira etapa foi realizar o profiling do conjunto de dados, usando os recursos do próprio **Databricks**. 
 ![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/ecc94f7c-8d5e-4548-8386-606ff1288ecb)
 ![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/880aaf03-6ab3-436b-a0c8-96e3532add6d)
 ![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/da4ae91d-81c6-4a0c-bc45-089d079b248d)
