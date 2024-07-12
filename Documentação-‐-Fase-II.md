@@ -54,7 +54,7 @@ No dia-a-dia, seria necessário buscar mais dados para melhorar a performance do
 8. Atualização da tabela temporária após o pré-processamento para a execução dos comandos em `SQL`
 ![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/30d98807-e802-4227-bb93-59defb66dbe0)
 
-9. Criação da tabela `tbl_heart` com os dados minimamente tratados para as realização das consultas em `SQL`
+9. Criação da tabela `tbl_heart` com os dados minimamente tratados para a realização das consultas em `SQL`
 ![image](https://github.com/user-attachments/assets/6ff5863b-5f97-462d-ae98-c5c37312eeec)
 ![image](https://github.com/user-attachments/assets/f27de95f-d6f4-491d-aadf-102bea79a2df)
 
