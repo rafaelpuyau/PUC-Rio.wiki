@@ -37,7 +37,9 @@ __VALE LEMBRAR__ : CSV e Parquet são dois formatos de arquivo populares para ar
 
 * Melhor desempenho para análise de big data : este formato é projetado para análise de big data, oferecendo desempenho superior em consultas complexas e processamento de dados em larga escala, especialmente quando utilizado com frameworks como Apache Spark e Hadoop. Logo, como trabalhei no **Databricks**, este formato foi a escolha mais acertada
 
-5. Criação de uma tabela temporária para o uso de comandos SQL
+5. Criação das tabelas temporária (`heart`) e permanente (`tbl_heart`) para o uso de comandos SQL
+![image](https://github.com/user-attachments/assets/a913f75c-9376-4eaf-a7ea-bc738a4d3993)
+
 ![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/18985457-e182-4529-a98f-2bd158e78cc6)
 
 6. Mensagem que informa o encerrmento desta etapa
