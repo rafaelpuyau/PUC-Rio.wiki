@@ -42,3 +42,5 @@ __VALE LEMBRAR__ : CSV e Parquet são dois formatos de arquivo populares para ar
 
 6. Mensagem que informa o encerrmento desta etapa
 ![image](https://github.com/rafaelpuyau/PUC-Rio/assets/67115933/40313cfb-9070-427e-ad59-96ca2feaefe8)
+
+[Clique aqui](https://github.com/rafaelpuyau/PUC-Rio/blob/main/Sprint_III/bronze.ipynb) para visualizar o notebook da camada **bronze**
